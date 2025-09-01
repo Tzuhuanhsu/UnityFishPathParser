@@ -1,0 +1,51 @@
+{
+  "WaveID": 101,
+  "FixedUpdateCountPerSecond": 20,
+  "WaveTimeInSeconds": 135,
+  "Infos": [
+    {
+      "InfoID": 10001,
+      "Fishs": [
+        {
+          "FishType": 1001,
+          "Probability": 1
+        },
+        {
+          "FishType": 1002,
+          "Probability": 1
+        },
+        {
+          "FishType": 1003,
+          "Probability": 1
+        }
+      ],
+      "TotalProbability": 3,
+      "PathIndex": 2,
+      "StartTimeFixedUpdateCounts": 20,
+      "LifeTimeFixedUpdateCounts": 200,
+      "SpeedCurve": 4
+    },
+    {
+      "InfoID": 10002,
+      "Fishs": [
+        {
+          "FishType": 1004,
+          "Probability": 3
+        },
+        {
+          "FishType": 1005,
+          "Probability": 2
+        },
+        {
+          "FishType": 1006,
+          "Probability": 1
+        }
+      ],
+      "TotalProbability": 6,
+      "PathIndex": 2,
+      "StartTimeFixedUpdateCounts": 20,
+      "LifeTimeFixedUpdateCounts": 200,
+      "SpeedCurve": 4
+    }
+  ]
+}

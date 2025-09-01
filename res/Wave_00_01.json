@@ -1,0 +1,16 @@
+{
+  "WaveID": 101,
+  "FixedUpdateCountPerSecond": 20,
+  "WaveTimeInSeconds": 135,
+  "Infos": [
+    {
+      "InfoID": 10001,
+      "Fishs": [],
+      "TotalProbability": 0,
+      "PathIndex": 2,
+      "StartTimeFixedUpdateCounts": 20,
+      "LifeTimeFixedUpdateCounts": 200,
+      "SpeedCurve": 4
+    }
+  ]
+}
